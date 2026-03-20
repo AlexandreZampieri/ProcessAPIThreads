@@ -1,0 +1,14 @@
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\bin\Debug\net8.0\ClimaComThreads.exe
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\bin\Debug\net8.0\ClimaComThreads.deps.json
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\bin\Debug\net8.0\ClimaComThreads.runtimeconfig.json
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\bin\Debug\net8.0\ClimaComThreads.dll
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\bin\Debug\net8.0\ClimaComThreads.pdb
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.AssemblyInfoInputs.cache
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.AssemblyInfo.cs
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.csproj.CoreCompileInputs.cache
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.dll
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\refint\ClimaComThreads.dll
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.pdb
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ClimaComThreads.genruntimeconfig.cache
+C:\Users\airto\source\repos\ClimaComThreads\ClimaComThreads\obj\Debug\net8.0\ref\ClimaComThreads.dll
